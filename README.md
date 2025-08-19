@@ -3,7 +3,7 @@ Application for facial expression recognition
 
 When it comes to facial expression identification, the Fer2013 dataset is a popular benchmark. Over 35,000 grayscale photos that have been divided into seven emotional categories: disgust, anger, fear, happy, sad, surprise, and neutral, make up the dataset. Since each image is assigned a label corresponding to one of these emotion classes, it may be used to train and assess emotion recognition algorithms. The breadth of this dataset and the range of facial expressions recorded in various backgrounds and lighting situations make it a popular choice for deep learning model training.
 
-## 📦 Dataset
+## 📦 Datasets
 In developing this final project, the goal is to identify the type of facial expression through images. The FER2013 Images Afaq (2023) dataset taken from the Kaggle platform is used to collect the required data. The images are equipped with category labels for each class. In this study, the images used are publicly available data. The data comes from the Facial Expression Recognition dataset collected from the Kaggle site.
 
 ## ⚙️ Stages 
@@ -63,3 +63,8 @@ A demo is temporarily available via ngrok
    python app.py
   ``` 
 5. Download Link Aplikasi Deteksi Wajah
+   
+![1234](https://github.com/user-attachments/assets/045b0ade-e209-490e-9d13-8d26c811151f)
+![1754816065722](https://github.com/user-attachments/assets/06bb4525-eac9-498d-a949-21e40ce8aea6)
+![1754816065685](https://github.com/user-attachments/assets/af6edbfd-917f-428f-8ccf-ecfdb4e54e9d)
+![1754816065667](https://github.com/user-attachments/assets/610f3a6b-c3f0-4186-b246-5fa65511e490)

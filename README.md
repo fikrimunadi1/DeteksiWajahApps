@@ -63,8 +63,3 @@ A demo is temporarily available via ngrok
    python app.py
   ``` 
 5. Download Link Aplikasi Deteksi Wajah
-   
-![1234](https://github.com/user-attachments/assets/045b0ade-e209-490e-9d13-8d26c811151f)
-![1754816065722](https://github.com/user-attachments/assets/06bb4525-eac9-498d-a949-21e40ce8aea6)
-![1754816065685](https://github.com/user-attachments/assets/af6edbfd-917f-428f-8ccf-ecfdb4e54e9d)
-![1754816065667](https://github.com/user-attachments/assets/610f3a6b-c3f0-4186-b246-5fa65511e490)
